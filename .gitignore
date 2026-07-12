@@ -1,0 +1,35 @@
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# React build files
+dist/
+build/
+
+# Logs
+*.log
+
+# AI Models (IMPORTANT)
+backend/model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Firebase keys
+firebase-adminsdk*.json
+
+# VS Code files
+.vscode/
+
